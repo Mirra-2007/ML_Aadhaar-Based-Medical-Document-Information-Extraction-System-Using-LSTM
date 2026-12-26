@@ -1,6 +1,3 @@
-LLM-Based Intelligent EHR Analysis System
-Mirra M         CSE         1st Year            CHENNAI INSTITUTE OF TECHNOLOGY
-
 ABSTRACT
 Electronic Health Records (EHR) are digital repositories of patient information, including medical history, diagnoses, prescriptions, and clinical notes. However, analyzing large volumes of EHR data manually is time-consuming and inefficient for healthcare professionals.
 This project presents an intelligent system that leverages Large Language Models (LLMs) to process and analyze EHR data effectively. The system can summarize lengthy patient records, extract critical medical information such as diseases and medications, and provide interactive question-answering through a chatbot interface.
