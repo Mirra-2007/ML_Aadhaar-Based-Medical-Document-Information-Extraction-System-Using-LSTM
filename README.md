@@ -57,6 +57,7 @@ Extracting text from EHR PDFs
 
 
 SYSTEM ARCHITECTURE
+it consists of the following:
 The system architecture is designed specifically for EHR processing:
 Input Layer: Accepts EHR documents (patient records)
 Processing Layer: Cleans and structures EHR data
